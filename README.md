@@ -108,6 +108,6 @@ CityResolve (Next.js App Router)
 - **Production URL:** [https://cityresolve-eta.vercel.app](https://cityresolve-eta.vercel.app)
 - **GitHub Repository:** [https://github.com/nitinkr21nv/CityResolve](https://github.com/nitinkr21nv/CityResolve)
 
-## Original Open-Source Attribution
+## License & Open-Source Attribution
 
-CityResolve is customized from the open-source **FixMyArea** project ([https://github.com/CwPranay/FixMyArea](https://github.com/CwPranay/FixMyArea)), licensed under the MIT License. See `LICENSE` for original copyright details.
+Distributed under the MIT License (see `LICENSE`). CityResolve is built upon an open-source FixMyArea civic reporting codebase with custom UI/UX, branding, security hardening, and feature enhancements.
