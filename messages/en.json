@@ -1,0 +1,446 @@
+{
+  "Header": {
+    "home": "Home",
+    "viewAllIssue": "All Issues",
+    "reportIssue": "Report Issue",
+    "myIssue":" My Issues",
+    "login": "Log in",
+    "sign up": "Sign up",
+    "profile": {
+      "settings": "Profile Settings",
+      "myAccount": "My Account",
+      "signOut": "Sign Out",
+      "userRole": "Community Member",
+      "authorityRole": "Local Authority",
+      "adminRole": "Administrator"
+    }
+  },
+  "LanguageSwitcher": {
+    "language": "Language",
+    "english": "English",
+    "hindi": "Hindi"
+  },
+  "HeroSection": {
+    "title": "Your City. Your Voice. Real Change.",
+    "subTitle": "A smart civic issue reporting and resolution platform connecting citizens with local authorities.",
+    "ReportButton": "Report an Issue",
+    "viewAllIssue": "Explore Issues",
+    "badge": "Civic-Tech Issue Platform",
+    "issuesResolved": "Issues Tracked",
+    "activeAreas": "Patna Wards Covered",
+    "trustedBy": "Built for",
+    "citizens": "citizens & local authorities",
+    "realTimeUpdates": "Live Status Timeline",
+    "trackReports": "Track every stage from open to resolved"
+  },
+  "HowItWorks": {
+    "title": "How It Works",
+    "subtitle": "Follow these simple steps to report and track civic issues in your area",
+    "badge": "Simple Process",
+    "ctaButton": "Start Reporting Issues Now",
+    "step1": {
+      "title": "Locate Issue",
+      "description": "Pin the exact location of the civic issue on our interactive map"
+    },
+    "step2": {
+      "title": "Report Details",
+      "description": "Add photos and describe the issue in your preferred language"
+    },
+    "step3": {
+      "title": "Track Progress",
+      "description": "Get real-time updates as authorities work on the solution"
+    }
+  },
+  "Features": {
+    "title": "Key Features",
+    "subtitle": "Everything you need to report, track, and resolve local issues.",
+    "badge": "Powerful Features",
+    "ctaText": "Ready to make a difference in your community?",
+    "ctaButton": "Get Started Now",
+    "locationBased": {
+      "title": "Location-Based Reports",
+      "description": "Pinpoint exact problem areas using GPS and maps."
+    },
+    "multiLanguage": {
+      "title": "Multi-Language Support",
+      "description": "Report issues in English, Hindi, or Marathi."
+    },
+    "photoEvidence": {
+      "title": "Photo Evidence",
+      "description": "Attach photos to strengthen your complaint."
+    },
+    "trackProgress": {
+      "title": "Track Progress",
+      "description": "Stay updated on your report until it's resolved."
+    }
+  },
+  "ImpactStats": {
+    "title": "Making a Real Difference",
+    "subtitle": "CityResolve empowers citizens to turn complaints into real actions.",
+    "badge": "Real Impact",
+    "bottomText": "Join thousands making a difference",
+    "unreported": "Local issues go unreported without citizen action",
+    "fasterResolution": "Faster resolution when issues are tracked collectively",
+    "citizensHelped": "Citizens already benefited from reporting",
+    "availability": "Always available to report issues"
+  },
+  "RoleModal": {
+    "signup": "Sign up as",
+    "user": "User",
+    "authority": "Authority"
+  },
+  "Auth": {
+    "Login": {
+      "title": "Sign In",
+      "welcomeBack": "Welcome back! Sign in to your account",
+      "accessAccount": "Access your account to manage local issues",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot your password?",
+      "signInButton": "Sign In",
+      "signingIn": "Signing In...",
+      "noAccount": "Don't have an account?",
+      "signUpUser": "Sign up as Community Member",
+      "signUpAuthority": "Sign up as Local Authority",
+      "secureLogin": "Secure login to help make your community better"
+    },
+    "Signup": {
+      "title": "Create Account",
+      "joinCommunity": "Join our community to report and fix local issues",
+      "asUser": "Join as a Community Member",
+      "asAuthority": "Join as a Local Authority",
+      "authorityNotice": "Authority accounts require verification documents",
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "Enter your full name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Create a strong password",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordPlaceholder": "Confirm your password",
+      "uploadingDocuments": "Uploading documents...",
+      "documentsRequired": "Please upload required documents",
+      "passwordMismatch": "Passwords do not match",
+      "docsLabel": "Authority Verification Documents",
+      "docsHelper": "Upload ID proof, official documents (JPG, PNG, PDF)",
+      "filesSelected": "file(s) selected",
+      "createButton": "Create Account",
+      "creatingAccount": "Creating Account...",
+      "createUserButton": "Create User Account",
+      "createAuthorityButton": "Create Authority Account",
+      "agreement": "By creating an account, you agree to help make your community better",
+      "success": {
+        "user": "Account created! You can login now.",
+        "authority": "Account created! Your documents are under verification. You can login after approval.",
+        "goToLogin": "Go to Login"
+      },
+      "errors": {
+        "uploadFailed": "Upload failed: {error}",
+        "signupFailed": "Signup failed. Please try again.",
+        "invalidFiles": "Some files were invalid. Only images and PDFs under 4MB are allowed."
+      },
+      "docsUploaded": "Documents uploaded successfully!",
+      "filesUploaded": "file(s) uploaded",
+      "uploadedFiles": "Uploaded Files",
+      "selectedFiles": "Selected Files",
+      "uploadedSuccessfully": "Uploaded successfully",
+      "uploadRequirements": "Upload Requirements",
+      "maxFileSize": "Maximum file size",
+      "maxFiles": "Maximum files",
+      "allowedFormats": "Allowed formats"
+    },
+    "ForgetPassword": {
+      "title": "Reset Password",
+      "description": "Enter your email address and we'll send you a link to reset your password",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email",
+      "resetButton": "Send Reset Link",
+      "sending": "Sending...",
+      "resetLinkSent": "Password reset link has been sent to your email",
+      "emailNotConfigured": "Password reset email service is not configured in this deployment.",
+       "serverError": "Something went wrong. Please try again",
+      "userNotFound": "No user found with this email",
+      "backToLogin": "Back to Login",
+      "secureReset": "Secure Password Reset"
+    } ,
+    "ResetPassword": {
+      "title": "Set New Password",
+      "description": "Enter your new password below to reset it",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "Enter your new password",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "Confirm your new password",
+      "resetButton": "Reset Password",
+      "resetting": "Resetting...",
+      "passwordResetSuccess": "Your password has been reset successfully. You can now log in.",
+      "backToLogin": "Back to Login",
+      "invalidToken": "The reset link is invalid or has expired.",
+      "serverError": "Something went wrong. Please try again.",
+      "passwordMismatch": "Passwords do not match"
+    }
+
+  },
+  "reportIssue": {
+    "title": "Report an Issue",
+    "subtitle": "Help us make our community better by reporting issues you encounter",
+    "form": {
+       "submitting": "Submitting...",
+      "uploadingImage": "Uploading image...",
+      
+      "issueTitle": {
+        "label": "Issue Title",
+        "placeholder": "Brief description of the issue"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Please provide detailed information about the issue"
+      },
+      "location": {
+        "label": "Location",
+        "placeholder": "Where did you encounter this issue?",
+        "helpText": "Please be as specific as possible (e.g., Near Central Park, Main Road)"
+      },
+      "images": {
+        "label": "Upload Image",
+        "uploadText": "Click to upload an image",
+        "singleFileInfo": "PNG, JPG up to 5MB",
+        "maxSizeError": "Image size should be less than 5MB",
+        "invalidTypeError": "Please upload only image files",
+        "selectedImage": "Selected Image"
+      },
+      "tips": {
+        "title": "Tips for better reports",
+        "items": [
+          "Provide clear and specific details",
+          "Include the exact location",
+          "Take a clear photo of the issue",
+          "Mention how long the issue has existed"
+        ]
+      },
+      "submit": "Submit Report",
+      "footer": "Your report will be reviewed by your area authority",
+      "successMessage": "Thank you! Your issue has been reported successfully.",
+      "validationError": "Please fill all required fields"
+    }
+  },
+    "allIssues": {
+      "title": "All Issues",
+      "authorityView": "Authority View",
+      "issuesFound": "{count} {count, plural, one {issue} other {issues}} found",
+      "gridView": "Grid",
+      "listView": "List",
+      "noImageUploaded": "No image uploaded",
+      "searchLocation": "Search Location",
+      "searchPlaceholder": "Search by city...",
+      "locationFilter": "Location Filter",
+      "useMyLocation": "Use My Location",
+      "gettingLocation": "Getting Location...",
+      "locationDetected": "Location detected - Filtering by distance",
+      "distance": "Distance",
+      "within1km": "Within 1 km",
+      "within2km": "Within 2 km",
+      "within5km": "Within 5 km",
+      "within10km": "Within 10 km",
+      "status": "Status",
+      "allStatuses": "All Statuses",
+      "open": "Open",
+      "inProgress": "In Progress",
+      "resolved": "Resolved",
+      "closed": "Closed",
+      "clearLocationFilter": "Clear location filter",
+      "noIssuesFound": "No issues found",
+      "noIssuesDescription": "Try adjusting your search criteria or filters to find what you're looking for.",
+      "startedToResolve": "Started to Resolve",
+      "resolving": "Resolving...",
+      "markResolved": "Mark Resolved",
+      "closing": "Closing...",
+      "closeIssue": "Close Issue",
+      "anonymous": "Anonymous",
+      "geolocationError": "Geolocation is not supported by your browser.",
+      "locationAccessDenied": "Location access denied. Please enable location permissions.",
+      "locationUnavailable": "Location information is unavailable.",
+      "locationTimeout": "Location request timed out.",
+      "unknownLocationError": "An unknown error occurred while retrieving location.",
+      "updateStatusError": "Failed to update issue status. Please try again."
+    },"myIssues": {
+    "title": "My Issues",
+    "issuesFound": "{count, plural, =0 {No issues found} =1 {1 issue found} other {# issues found}}",
+    "gridView": "Grid View",
+    "listView": "List View",
+    "searchLocation": "Search",
+    "searchPlaceholder": "Search by location or title...",
+    "status": "Status",
+    "allStatuses": "All Statuses",
+    "open": "Open",
+    "inProgress": "In Progress",
+    "resolved": "Resolved",
+    "closed": "Closed",
+    "noIssuesFound": "No Issues Found",
+    "noIssuesDescription": "You haven't reported any issues yet. Start by reporting a new issue in your area.",
+    "reportNewIssue": "Report New Issue",
+    "noImageUploaded": "No image uploaded",
+    "anonymous": "Anonymous"
+  },
+  "profileSettings": {
+    "title": "Profile Settings",
+    "subtitle": "Manage your account information and preferences",
+    "profileInfo": "Profile Information",
+    "profileInfoDesc": "Update your personal details",
+    "changePassword": "Change Password",
+    "changePasswordDesc": "Update your password to keep your account secure",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "authorityRole": "Authority",
+    "citizenRole": "Citizen",
+    "edit": "Edit",
+    "change": "Change",
+    "saveChanges": "Save Changes",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm New Password",
+    "updatePassword": "Update Password",
+    "updating": "Updating...",
+    "passwordRequirement": "Password must be at least 6 characters",
+    "passwordHiddenMessage": "For security reasons, your password is hidden. Click 'Change' to update it.",
+    "profileUpdateSuccess": "Profile updated successfully!",
+    "profileUpdateError": "Failed to update profile. Please try again.",
+    "passwordUpdateSuccess": "Password updated successfully!",
+    "passwordUpdateError": "Failed to update password. Please check your current password.",
+    "passwordMismatch": "New passwords do not match",
+    "passwordTooShort": "Password must be at least 6 characters long"
+  },
+    
+  "Testimonials": {
+    "title": "Community Stories",
+    "subtitle": "See how citizens and local teams use CityResolve",
+    "badge": "Community Impact",
+    "user1": {
+      "name": "Rahul Verma",
+      "location": "Boring Road, Patna",
+      "quote": "Reporting a broken streetlight took less than a minute with map pinpointing and a clear reference ID to track updates."
+    },
+    "user2": {
+      "name": "Sanya Kumari",
+      "location": "Kankarbagh, Patna",
+      "quote": "Being able to track the progress timeline of my complaint gives me confidence that civic issues are handled transparently."
+    },
+    "user3": {
+      "name": "Amit Sinha",
+      "location": "Bailey Road, Patna",
+      "quote": "Multi-language support in English, Hindi, and Marathi makes civic reporting accessible for every resident in our ward."
+    }
+  },
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Get answers to common questions about using CityResolve",
+    "badge": "Got Questions?",
+    "ctaText": "Still have questions?",
+    "ctaButton": "Contact Support",
+    "anonymity": {
+      "question": "Can I report issues anonymously?",
+      "answer": "While you need an account to report issues, but if you report without login in app your report will be anonyms to others also your personal information is never shared publicly. Only your area/locality is shown with the reported issue."
+    },
+    "process": {
+      "question": "How does the reporting process work?",
+      "answer": "Simply select the issue type, add photos, mark the location on the map, and provide a description. Our system automatically routes it to the relevant authority."
+    },
+    "languages": {
+      "question": "What languages are supported?",
+      "answer": "Currently, we support English, Hindi, and Marathi. You can switch languages anytime from the settings menu."
+    },
+    "response": {
+      "question": "How long until I get a response?",
+      "answer": "Most issues receive initial acknowledgment within 24 hours. Resolution time varies based on the type and complexity of the issue."
+    },
+    "verification": {
+      "question": "How are issues verified?",
+      "answer": "Local authorities verify reported issues through photo evidence and site visits when necessary. Community members can also upvote to confirm existing issues."
+    }
+  },
+  "Footer": {
+    "about": {
+      "title": "About CityResolve",
+      "description": "A smart civic issue reporting and resolution platform connecting citizens with local authorities. Independent civic-tech prototype — not an official government website."
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "home": "Home",
+      "howItWorks": "How It Works",
+      "features": "Features",
+      "reportIssue": "Report Issue",
+      "contact": "Contact"
+    },
+    "contact": {
+      "title": "Contact Us"
+    },
+    "language": {
+      "title": "Choose Language"
+    },
+    "copyright": "All rights reserved."
+  },
+  "AuthorityDashboard": {
+    "title": "Authority Command Center",
+    "subtitle": "Real-time insights and civic issue management",
+    "loading": "Loading dashboard...",
+    "retry": "Retry",
+    "failedToLoad": "Failed to load data",
+    "exportReport": "Export Report",
+    "exporting": "Exporting...",
+    "exportSuccess": "Report exported successfully!",
+    "exportError": "Failed to export report. Please try again.",
+    "kpi": {
+      "overallEfficiency": "Overall Efficiency",
+      "mostReported": "Most Reported",
+      "reports": "reports",
+      "topHotspot": "Top Hotspot",
+      "more": "more",
+      "avgResponseTime": "Avg Response Time",
+      "days": "days",
+      "overdueIssues": "Overdue Issues",
+      "pendingDays": "Pending >7 days"
+    },
+    "charts": {
+      "issuesByCategory": "Issues by Category",
+      "newVsResolved": "New vs Resolved Issues",
+      "departmentPerformance": "Department Performance",
+      "loadingChart": "Loading chart..."
+    },
+    "attention": {
+      "title": "Needs Attention",
+      "items": "items",
+      "noUrgentIssues": "No urgent issues at the moment 🎉",
+      "takeAction": "Take Action",
+      "loading": "Loading...",
+      "viewAllPending": "View All Pending Issues",
+      "daysOverdue": "days overdue",
+      "critical": "Critical",
+      "rating": "Rating",
+      "unassigned": "Unassigned"
+    },
+    "feedback": {
+      "title": "Citizen Feedback",
+      "distribution": "Feedback Distribution",
+      "satisfactionIndex": "Satisfaction Index",
+      "outOf": "Out of 100",
+      "recentComments": "Recent Comments"
+    },
+    "categories": {
+      "roadDamage": "Road Damage",
+      "garbage": "Garbage",
+      "streetlights": "Streetlights",
+      "waterSupply": "Water Supply",
+      "others": "Others"
+    },
+    "departments": {
+      "roads": "Roads",
+      "sanitation": "Sanitation",
+      "electricity": "Electricity",
+      "water": "Water"
+    }
+  }
+}
